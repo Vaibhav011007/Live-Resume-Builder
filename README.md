@@ -1,5 +1,5 @@
 # Folio – Live Resume Builder
-
+Live Link - https://resumebuilder-rust-nine.vercel.app/
 Plain HTML, CSS and JavaScript. No build step, no frameworks.
 
 ## Run
